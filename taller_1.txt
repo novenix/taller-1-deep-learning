@@ -1,0 +1,80 @@
+El objetivo del siguiente taller es hacer un análisis de clasificación empleando redes
+neuronales feed-forward (FFNN – MLP)
+Considerasiones de presentación del trabajo
+Para realizar el análisis del problema se deberá descargar el dataset indicado en el
+taller y disponer de un ambiente de trabajo que incluya un intérprete de Python3
+(Anaconda, Colab, etc.).
+Puede emplear las librerias para el tratamiento, manipulación y visualización de
+resultados de datos como pandas, matplotlib, etc.
+Para la programación de las redes puede programar sus propios algoritmos en
+Python, o emplear las librerias de Scikit-learn, TensorFlow y Keras.
+La entrega del taller debe ser en un documento PDF tipo informe con el desarrollo de
+los puntos y preguntas del trabajo, así como también el código fuente.
+Todo se entregará por medio del campus virtual.
+Taller
+1) Comprensión del dataset
+Se trabajará con el dataset de la página Kaggle, por lo cual deberá ser descargado del
+siguiente enlace
+https://www.kaggle.com/crowdflower/twitter-user-gender-classification/
+
+
+2) Comprensión del dataset
+• ¿Qué información presenta el dataset?, describir las principales características
+del dataset asi como de la variable objetivogender.
+• Realice un análisis grafico que permita ver la distribución y ver las
+correlaciones
+ 
+3) Limpieza de datos
+De las variables que componen el problema cuales pueden ser implementadas para la
+construcción del modelo, justifique la respuesta.
+4) Utilización variables categóricas
+En el problema existen variables categóricas, realice una transformación de las
+variables categóricas para que puedan ser analizadas en el problema y volver a
+construir el modelo, justifique el proceso de trasnformación realizado
+
+5) Construcción del dataset
+Para realizar el análisis de clasificación se sugiere realizar un particionamiento entre
+dos conjuntos (entrenamiento, pruebas) o tres conjuntos de entrenamiento,
+(entrenamiento, validación, pruebas)
+• ¿Qué diferencia hay en usar un conjunto de validación?
+• ¿mejora los resultados en la construcción del modelo usar un conjunto de
+validación?
+• ¿Qué información provee el uso de un conjunto de validación?
+6) Elaboración del modelo
+Diseñar diferentes soluciones empleando diferentes arquitecturas
+• Perceptrón unicapa
+• Red neuronal con una capa oculta con un numero de neuronas igual al numero
+de entradas
+• Red neuronal con dos capas ocultas, la primera con las mitad de las entradas y
+la segunda con la misma cantidad de la capa oculta, la tercera capa será la de
+salida
+Tenga en cuenta la funcion escalon (TLU) para la red perceptronica y las funciones
+de activación de las capas ocultas (ReLU) y la capa de salida (sigmoide) en el caso de
+las redes multicapa.
+7) Análisis de Resultados
+Construya la matriz de confusión, realice las metricas de evaluación (acuraccy,
+precisión, recall, f1 score) para cada uno de los modelos.
+Realice un análisis comparativo de cada uno de los resultados de cada modelo.
+8) Ajustes
+Explique que otros ajustes puede hacerse al dataset, modelo o técnica para construir
+un nuevo modelo con el cual posiblemente se pueda mejorar la predicción y
+modelamiento de los datos obtenidos anteriormente.
+Por ejemplo podría considerar las siguiente revisiones:
+• Cambios de la función de activación, aumento o disminución de neuronas y/o
+capas, funcion de aprendizaje
+• Tratamiento adicional de los datos
+• Rendimiento, ¿es necesario agregar mas neuronas o capas?, métodos de
+entrenamiento (secuencial, batch)
+El plantear la hipotesis no necesariamente considera su desarrollo, simplemente
+justificar las modificaciones que realizaría para mejorar los resultados y obtener un
+mejor modelo.
+9) Bono (5% adicional)
+
+• En base a las hipótesis planteadas en el punto anterior realizar la construcción
+del modelo.
+• ¿mejoro o empeoró el modelo?, ¿la hipótesis fue correcta?, justifique su
+respuesta
+La limitante para la implementación de un nuevo modelo está restringido a la
+arquitectura de FFNN – MLP, es decir, no es valido el uso de otras arquitecturas como
+redes convolucionales (CNN), recurrentes (RNN), o procesamiento de lenguaje
+natural (PLN).

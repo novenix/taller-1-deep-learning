@@ -1,0 +1,366 @@
+REFERENCIA - CONTEXTO DE CONVERSACIÓN
+=====================================
+
+Este archivo contiene una transcripción resumida de la conversación de contexto 
+que se tuvo durante el desarrollo del Taller 1 de Deep Learning.
+
+CONTEXTO GENERAL:
+- Proyecto: Clasificación de Género en Twitter usando Redes Neuronales
+- Objetivo: Implementar pipeline completo de ML con arquitectura modular
+- Dataset: Metadatos de perfiles de Twitter para clasificación binaria (male/female)
+
+CONVERSACIÓN DE DESARROLLO:
+---------------------------
+
+Transcript
+August 23, 2025, 11:35PM
+
+Juan Diego Peña Mayorga   0:03
+Estén con un valor por defecto cero, esto puede ser un sesgo, pero de igual modo fue el mejor tratamiento que le encontré y acá seleccionamos las columnas principales con las que nos quedamos.
+Listo y ya.
+Esto es sólo una validación si no encuentra una de las columnas que queremos y listo, se acabó.
+
+Nicolas Torres Paez   0:20
+¿Listo?
+Listo entonces sería básicamente limpieza de datos. Luego está la exploración de datos y luego el entrenamiento, que esos son como los 3 pasos importantes y ahí ya se dividen un poco más en el.
+
+Juan Diego Peña Mayorga   0:33
+La exploración va primero.
+
+Nicolas Torres Paez   0:37
+Ah o K. Exploración de datos a distancia explorar datos.
+
+Juan Diego Peña Mayorga   0:43
+Sí, porque después de que ya exploramos y limpiamos luego, si dividimos el dataset, que este es un simple script de división. De igual modo tú puedes manejar la división. Acá también está en el ritme, pero por si acaso, fíjate acá están los valores.
+
+Nicolas Torres Paez   1:00
+Bien.
+
+Juan Diego Peña Mayorga   1:04
+YYYY ya creo que eso es todo lo que puede, se puede modificar lo que que hay configurable.
+
+Nicolas Torres Paez   1:14
+¿Listo? Igual pues no sería nada de eso. Es necesario, digamos modificarlo ya, ahorita no ya con esos resultados basta.
+
+Juan Diego Peña Mayorga   1:21
+Y mira, de igual modo, hay gráficas de la edad, esto es gráfica de la edad y distribución de la inquietud por texto de tweet, la frecuencia se nota que hay unos bastante larguitos distribución del número de tros de Josh Men. O sea, que tan certeros que se llama macho hembra. Género versus coincidencia este Brandt es interesante, te sugiero que le eches un ojito.
+Y esta es la que más información da, porque Fíjate que macho y hembra al final en el dataset no están tan desbalanceadas un poquito, no más. ¿Entonces la primera pregunta, y es por qué con un perceptrón unicapa que nos pide el taller nos pasa esto?
+Porque de igual modo, sí hacemos más complejo el modelo. De igual modo nos pasa esto y porque pese a que después le agregamos esto pasa esto y la respuesta ya la vimos con Leonardo. Si sabes cuál es, no.
+
+Nicolas Torres Paez   2:03
+¿O K listo?
+¿Cuál es?
+
+Juan Diego Peña Mayorga   2:23
+¿Mi teoría? Hipótesis posiblemente me equivoque, se estancó en un mínimo local. Los datos están hechos para estancarse en un mínimo local.
+
+Nicolas Torres Paez   2:35
+Ah o K o K.
+Listo, solo reviso por ahí le sí.
+
+Juan Diego Peña Mayorga   2:40
+Dame 1, segundo, Nico Dame 1 segundo cuéntamelo.
+
+Edgar Julian Gonzalez Sierra   2:48
+Hola.
+
+Juan Diego Peña Mayorga   2:49
+Dímelo, Dímelo, Nico, Dame 1, segundo.
+
+Edgar Julian Gonzalez Sierra   2:50
+Son.
+
+Nicolas Torres Paez   2:56
+A.
+
+Juan Diego Peña Mayorga   2:59
+Te salga, ya voy, dame 1 segundo, para luego, dime.
+
+Edgar Julian Gonzalez Sierra   3:00
+No escucha.
+Ya mejor, ya amor.
+
+Juan Diego Peña Mayorga   3:05
+Bien acá en una tarea.
+No.
+Sí.
+No te lo llevaste. ¿Se te olvidó pagarlo también? Mañana hablamos si quieres.
+Vale, bueno.
+Chao.
+
+Nicolas Torres Paez   3:44
+¿Qué onda? ¿Cómo has ahí? ¿Todo bien?
+
+Juan Diego Peña Mayorga   3:47
+Punto.
+
+Edgar Julian Gonzalez Sierra   3:50
+Hola, hola, dígame Julian, Porfa.
+
+Nicolas Torres Paez   3:53
+Ah Julian.
+
+Edgar Julian Gonzalez Sierra   3:58
+¿Qué pasó con esa tala de confusión? ¿Por qué hay tantos errores?
+
+Nicolas Torres Paez   4:03
+¿Bueno, parece que se queda en un mínimo local, pero yo voy a revisar por lo menos en el primero y en el segundo, como la la razón principal, o sea, sin tocar código ya como investigando porque puede haber sido, pero aquí con Juan pues estábamos baleando y, o sea, puede ser que se haya estancado en un mínimo local?
+
+Juan Diego Peña Mayorga   4:24
+Es mi teoría, dado que lo único que cambié y también probé con 3 capas que funcionó por un culo, pero cambié el optimizador, que es Adam, que genera una aleatoriedad de saltos en mínimos locales para llegar al mínimo total.
+
+Nicolas Torres Paez   4:24
+Bien.
+
+Juan Diego Peña Mayorga   4:40
+Y por eso, cuando cambiamos encima con escalado y ada mejora mucho.
+
+Edgar Julian Gonzalez Sierra   4:50
+¿Como que siguen habiendo varios errores, no?
+
+Juan Diego Peña Mayorga   4:53
+Es.
+¿Ah, bueno, claro está que esta no tiene muchas épocas, no? Pongámosle a 50 a ver cómo, cómo le va.
+
+Nicolas Torres Paez   5:10
+¿Tienes la de la, la de la lo de la?
+
+Juan Diego Peña Mayorga   5:12
+¿Sí, Juliana, qué pasó Nico?
+
+Nicolas Torres Paez   5:16
+Es de tener lo de la tasa de aprendizaje, una gráfica de la tasa de aprendizaje, por o no ni idea, o sea.
+
+Juan Diego Peña Mayorga   5:23
+Ay, no, la saqué. Si hubiera sido bueno, no, no la saqué.
+
+Nicolas Torres Paez   5:26
+¿Bueno, no importa si hubiera sido bueno, cómo pasar a ver si estaba aprendiendo, no? Y por eso, pues, tendría sentido igual tirarle más épocas.
+
+Edgar Julian Gonzalez Sierra   5:33
+Pues de hecho es de varios parámetros para el cual está jodiendo.
+Pues generalmente esa gráfica ayuda bastante.
+
+Juan Diego Peña Mayorga   5:47
+Daft, ****.
+Como así que se me perdió, no puede ser.
+Ah, no, ya sé qué pasa, qué pena. Solo denme un segundito.
+¿Juliana alcanzaste a escuchar algo de del código o no?
+
+Edgar Julian Gonzalez Sierra   6:39
+No es que yo recién acabo de llegar, entonces no alcancé a escuchar.
+
+Juan Diego Peña Mayorga   6:44
+Dale, no te preocupes, entonces lo que íbamos hablando con Nico, que de igual modo, por si acaso, pues el rimi es súper explicativo. También hice un resumen como lo del negocio que esto puede ir en el taller, entonces acá dejo la estructura muy importante, los confis, los ejecutables y recursos. ¿Por qué?
+Porque es ahí, literalmente, donde está el código son 7 b punto país es un pipeline entonces también hay un required por si el profesor lo quiere probar, lo importante son los confics. ¿Por qué? Porque estos configs nos declaran cómo van a ser los modelos que vamos a usar en este caso, pues el profesor nos pidió un unicapa, pues es un perceptrón.
+¿Luego nos pidió un una capa con una capa de activación relu una oculta y salía sigmoide, cierto?
+¿También nos pidió una de 2 capas con la activación relu salida sigmoide cierto?
+¿Y para los punto 789 nos dice, bueno, y qué le puede mejorar para eso? Primero hicimos un escalado con Adam, o sea que primero normalizábamos y también le pasábamos Adam con el optimizador, con una capa y 2 capas, y por eso, pues ahí las gráficas se veían muy diferente, te aseguro, le metes 3 capas, no vas a ver gran cambio.
+Que eso es exactamente lo que creo que el profesor quería mostrar y los porqués le estaba mostrando a Nico las las gráficas que saqué para el ED. A para, como la investigación de los datos, porque esas características cuál se pega, con cuál, la general coventfield distribution, que es como la confianza que se tiene en la variable porque al final pues se está adivinando.
+Distribución de la variable género, género con confianza justmen y el largo distribución de los tuits. Para esto se hizo todo un tratamiento de eliminar las stopwords. Qué más era la codificación de the United States del perfil el género en one Hourycouting.
+Sí, todo eso es del tratamiento, que eso es de la limpieza. Entonces le decía Nico, primero va la exploración porque necesitamos saber qué vamos a tratar. Luego va la limpieza.
+Sigue de hecho el divisor. Sí, porque con esto dividimos los los conjuntos, los conjuntos se pueden modificar. ¿Sí, claro, aquí está la forma de modificarlos en este momento está en 701515 listo?
+Me des.
+
+Edgar Julian Gonzalez Sierra   9:26
+Actualmente para estar usando el validación es que me es que por lo menos me imagino que de validación es como para generar las gráficas de las de los hiperparámetros, pero pues no, no sé para qué lo estás dando ahí el. El conjunto de validación.
+
+Juan Diego Peña Mayorga   9:40
+Este es el de validación.
+
+Edgar Julian Gonzalez Sierra   9:44
+Sí, pero pues para que los.
+
+Juan Diego Peña Mayorga   9:47
+Porque lo estamos haciendo con batch.
+Es como si fuera un capo, por así decirlo, mira tamaño del batch.
+Entonces, ahí se usa el de validación y estas salidas son contra el de pruebas.
+Y yo donde yo, ah. ¿Bueno, entonces, se dividen los datos y acá ya vienen 2 códigos al tiempo, porque uno es la declaración de Arquitecturas que esto genera, los modelos que uno le manda acá automáticamente y luego se evalúa versus los modelos listo?
+Aquí se entrena y luego se evalúa.
+Y listo, eso es todo lo que corre al main.
+
+Edgar Julian Gonzalez Sierra   10:43
+¿Pero, por qué? Qué tiene que ver qué usar batch. ¿Con que tengo que usar conjunto de de validación?
+¿Solo que que quieres eso?
+No entiende esa parte.
+
+Juan Diego Peña Mayorga   10:57
+La validación nos ayuda a saber si tiene sobre o sobre entrenamiento o sobre entrenamiento.
+Es sólo un control más. De igual modo, estas matrices de acá, que están construidas contra test no contravalidación, mira que acá tenemos accurase y validation accuracy. Recuerda que mientras que estos que estos valores sean casi iguales y superen el porcentaje del mayor de la mayor categoría.
+
+Edgar Julian Gonzalez Sierra   11:16
+O K.
+Igualmente.
+
+Juan Diego Peña Mayorga   11:29
+Significa que está bien entrenado.
+
+Edgar Julian Gonzalez Sierra   11:32
+Igualmente, creo que serviría para generar gráficas con los hiperparámetros para ver cómo cambian, porque creo que eso también le interesaría al profe.
+
+Juan Diego Peña Mayorga   11:43
+Sí, puedes ver.
+
+Edgar Julian Gonzalez Sierra   11:47
+Aunque en 5 en 50 épocas ya se trabó reduro, pero bueno.
+
+Juan Diego Peña Mayorga   11:52
+¿Hay juepucha, es que esto tiene 5050 épocas, por qué tiene eso?
+
+Nicolas Torres Paez   12:01
+De ahí que tú le metiste sin comida, déjalo así ya.
+
+Juan Diego Peña Mayorga   12:05
+Se me fue la mano, qué pena.
+
+Edgar Julian Gonzalez Sierra   12:09
+Pero sí esas gráficas creo que sean interesantes.
+Sobre todo para realizar resultados.
+
+Nicolas Torres Paez   12:15
+Ah, bueno, sí.
+
+Juan Diego Peña Mayorga   12:19
+De igual modo, todo esto ya está montado en un archivo de en nuestro Grupo.
+
+Nicolas Torres Paez   12:27
+Sí, ahí lo ve este en mi país.
+
+Juan Diego Peña Mayorga   12:29
+Chayder punto, sí, sí.
+Chistosamente creo que la de percepción es la que más demora.
+
+Edgar Julian Gonzalez Sierra   12:50
+¿No sé, es que ya en 50 épocas he trabajado ya no, ya no sube más mucho la quiebra? Sí.
+De hecho, la segunda tampoco pasa de las 10:00 épocas ya deja de subir.
+
+Nicolas Torres Paez   13:08
+Uhm Uhm.
+
+Juan Diego Peña Mayorga   13:09
+Pero fíjate que con Adam eso es distinto, ahorita estamos viendo las sicmobiliales que son las que el profe pidió.
+Si no estoy mal, esta ya es una.
+Ahí ya terminó todo. Entonces si quieren acá otra vez esta.
+Esta es la misma del taller, esto son 10 épocas, esto son 50 épocas, exactamente lo mismo.
+Con la del taller no. Pero es que Adam, de una vez, mejoró un montón.
+Sorry es casado.
+
+Nicolas Torres Paez   14:16
+Ese te sobreescribió las imágenes.
+
+Juan Diego Peña Mayorga   14:19
+Sí, de igual modo, si tú cambias algo del config de esta configuración, él te va a generar un nuevo nombre, porque Fíjate que el nombre está hecho a raíz de la base que tú le crees.
+
+Nicolas Torres Paez   14:30
+Sí o K.
+Ah, en ese caso, como les metiste 50 épocas no te reemplazó el de las épocas si no te puso otra no de May es la de abajo.
+
+Juan Diego Peña Mayorga   14:40
+Mira, 1010 épocas, 50 épocas tal cual.
+
+Nicolas Torres Paez   14:48
+Ah, yo lo mismo.
+
+Juan Diego Peña Mayorga   14:50
+Sí.
+Con esto, de hecho, también podemos descartar ni las épocas ni más capas funcionan.
+
+Edgar Julian Gonzalez Sierra   15:02
+Sí no, pues me imagino que es que el dato de SET está muy complicado, debe ser muy difícil linealmente. Separable me imagino porque no.
+
+Juan Diego Peña Mayorga   15:03
+¿Con quién habla?
+
+Edgar Julian Gonzalez Sierra   15:11
+Porque no, no mejora mucho con más entrenamiento.
+Tampoco parece que tenga sobreajuste.
+
+Juan Diego Peña Mayorga   15:21
+No. De hecho, las métricas indican que no lo tiene. O bueno si lo tiene, al menos no es muy fuerte. Sí, mira que no, no es tan fuerte.
+
+Edgar Julian Gonzalez Sierra   15:33
+Sí, no, o sea.
+
+Juan Diego Peña Mayorga   15:33
+Difiere por 0.01, o sea, no, no hay sobreajuste.
+
+Edgar Julian Gonzalez Sierra   15:38
+Igual está un poquito alto, pero no creo que es mucho, la verdad.
+
+Juan Diego Peña Mayorga   15:42
+No, no, no.
+Ah, bueno, y por si acaso, en la evaluación todos los modelos botan, esto, no botan estas gráficas de confusión aquí. Pero por si acaso, también gráficas es lo importante.
+¿Y estos chicos?
+
+Nicolas Torres Paez   16:19
+Listo, si quieren, denme por ahí hasta las 9, mientras que aquí preparo todo y pues para poder avisar, porque son las 7:00, o sea 2 horitas YY bueno, ahí paso los avances, esto yo creo que le puedo dar por ahí está el cuarto o quinto punto.
+
+Juan Diego Peña Mayorga   16:34
+¿De igual modo, el taller está para el lunes, no?
+
+Nicolas Torres Paez   16:37
+Sí, por eso.
+
+Edgar Julian Gonzalez Sierra   16:37
+Sí, igual yo mañana comienzo sí o sí, trabajando sobre lo que hayas hecho y ya sabes.
+
+Nicolas Torres Paez   16:43
+De una listo yo yo genero ahí un documento en en files y lo dejo ahí listo.
+
+Juan Diego Peña Mayorga   16:43
+De buen modo.
+
+Edgar Julian Gonzalez Sierra   16:43
+Si algo no.
+Sí, si algo Juan también lo revisas cuando terminas de escribir, por si el caso se nos pasó algo, ya que pues por si acaso y.
+
+Juan Diego Peña Mayorga   16:55
+Sí, ningún problema y de igual modo, si si se me llegan a haber colgado sobre algo me avisas mañana y yo lo termino sin problema.
+
+Nicolas Torres Paez   17:03
+Dale. No hay problema listo, igual yo le voy a dar ahorita.
+
+Juan Diego Peña Mayorga   17:05
+So so.
+De una.
+
+Nicolas Torres Paez   17:10
+Bueno, listo, muchas gracias, nos vemos.
+
+Edgar Julian Gonzalez Sierra   17:13
+¿Vale que estés muy bien?
+Chaos.
+
+Nicolas Torres Paez stopped transcription
+
+Temas principales discutidos:
+Procesamiento de Datos: Se habló sobre la limpieza, exploración y división del dataset como pasos fundamentales del pipeline.
+
+Estructura del Proyecto: Discutieron la organización del código en carpetas de configuración (configs), ejecutables y recursos, y el uso de un pipeline automatizado.
+
+Arquitectura de Modelos: Se mencionaron las diferentes arquitecturas de redes neuronales utilizadas, como el perceptrón unicapa y modelos con capas ocultas y funciones de activación ReLU y Sigmoide.
+
+Optimización y Entrenamiento: Un tema central fue el problema del estancamiento en un "mínimo local" y cómo el uso del optimizador Adam junto con el escalado de datos mejoró significativamente los resultados.
+
+Evaluación de Rendimiento: Analizaron el rendimiento de los modelos a través de métricas como accuracy, validation accuracy y matrices de confusión, discutiendo la ausencia de un sobreajuste (overfitting) significativo.
+
+Análisis de Resultados: Concluyeron que aumentar la complejidad (más capas o más épocas de entrenamiento) no mejoraba sustancialmente el rendimiento, sugiriendo que la dificultad radicaba en la naturaleza del dataset.
+
+INSIGHTS CLAVE DEL DESARROLLO:
+El principal obstáculo fue el estancamiento del modelo en un mínimo local. Esta fue la hipótesis principal para explicar por qué el rendimiento inicial era bajo.
+
+El cambio de optimizador a "Adam" fue la mejora más efectiva. Este cambio permitió al modelo superar el mínimo local y mejorar notablemente su capacidad de aprendizaje.
+
+Añadir más capas o épocas de entrenamiento no fue una solución efectiva. Se demostró que ni el aumento de la complejidad del modelo ni un entrenamiento más prolongado generaban un cambio significativo, lo que apunta a que el dataset no es linealmente separable.
+
+El conjunto de datos no presenta un desbalanceo de clases significativo, por lo que este no era el origen del problema de rendimiento.
+
+INSTRUCCIONES DE USO:
+Para usar este contexto en futuros desarrollos:
+1. Leer el README.md para entender la estructura
+2. Revisar el CLAUDE.md para detalles técnicos
+3. Examinar las configuraciones en configs/
+4. Seguir el pipeline definido en main.py
+
+Fecha: Agosto 2025
+Autor: Desarrollado en colaboración con Claude AI

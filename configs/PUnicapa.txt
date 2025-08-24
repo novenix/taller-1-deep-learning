@@ -1,0 +1,2 @@
+tipo: perceptron
+tag: Taller

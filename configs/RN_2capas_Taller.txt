@@ -1,0 +1,11 @@
+tipo: red_neuronal
+capas_ocultas: 2
+neuronas_1: <NUM_ENTRADAS_HALF>
+activacion_1: relu
+neuronas_2: <NUM_ENTRADAS_HALF>
+activacion_2: relu
+activacion_salida: sigmoid
+optimizer: sgd
+epochs: 15
+batch_size: 64
+tag: Taller
